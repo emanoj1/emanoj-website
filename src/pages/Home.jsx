@@ -16,15 +16,12 @@ export default function Home() {
   const projects = [
     { label: "StarterBP", href: "https://starterbp.com" },
     { label: "HeyMyBand", href: "https://heymyband.com" },
-    { label: "Client Logo Wall", href: "https://clientlogowall.com" },
     { label: "Share Your Kofi", href: "https://shareyourkofi.com" },
   ];
 
   const creations = [
     { label: "Purple Dino Books", href: "https://purpledinobooks.com" },
-    { label: "Chester, The Dino", href: "https://chesterthedino.com" },
-    { label: "The Red Box Tees", href: "https://theredboxtees.com" },
-    { label: "These Stickers", href: "https://thesestickers.com" },
+    { label: "The Red Box Tees", href: "https://www.redbubble.com/people/theredboxtees/shop" },
   ];
 
   // Contact Tally URL
@@ -88,27 +85,6 @@ export default function Home() {
                   Other fun things I do!
                 </p>
               </Section>
-
-              <Section title="Learn from me 👨‍🎓">
-                <p className="small" style={{ marginBottom: 12 }}>
-                  I occasionally teach beginner-friendly sessions based on
-                  things I’ve learned by doing — calmly, practically, and
-                  without hype.
-                </p>
-
-                <div className="buttons">
-                  <ButtonLink href="/make-ai-movies" variant="primary">
-                    Make AI Movies
-                  </ButtonLink>
-
-                  <ButtonLink href="/learn-to-code-quick" variant="primary">
-                    Quickly Launch Web Apps
-                  </ButtonLink>
-
-                </div>
-              </Section>
-
-              
 
               <Section title="Contact 📫">
                 <div className="buttons">
